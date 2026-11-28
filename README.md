@@ -69,6 +69,9 @@ Presentations: AAEA & WAEA Joint Annual Meeting 2025 (Best Poster Award Recipien
 </details>
 <br>
 
+"Using Large Language Models to Select Donor Pools in Synthetic Control Methods"
+<br>
+
 "Financial Literacy and Small Firm Performance in Uganda", with Ester Agasha, Andrew Hobbs, Travis Lybbert, Nathalie Nyanga, and Bruce Wydick
 <br>
 
